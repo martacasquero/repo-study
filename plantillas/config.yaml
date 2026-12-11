@@ -1,0 +1,28 @@
+# Configuración de ejemplo para pipeline_template.py
+# Las credenciales NO van aquí: usa variables de entorno o un .env fuera del repo.
+
+origen:
+  tipo: csv                 # csv | parquet | sql
+  ruta: datos_ejemplo.csv
+  # url: ${DB_URL}          # para sql
+  # query: SELECT * FROM tabla
+
+rutas:
+  raw: data/raw
+  cuarentena: data/quarantine
+
+validacion:
+  columnas_obligatorias: [id, fecha]
+  no_nulos: [id, fecha]
+  unicos: [id]
+
+transformacion:
+  claves_unicas: [id]
+  columnas_fecha: [fecha]
+
+destino:
+  tipo: parquet             # parquet | sql
+  ruta: data/output/tabla_final.parquet
+  # url: ${DW_URL}
+  # tabla: fact_ventas
+  # modo: replace           # replace | append
