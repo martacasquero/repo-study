@@ -13,6 +13,7 @@ Apuntes generales y plantillas reutilizables para diseñar un **modelo de datos*
 | 5 | [05_checklist.md](05_checklist.md) | Checklist paso a paso para arrancar cualquier proyecto |
 | 6 | [06_tecnologias.md](06_tecnologias.md) | Tecnologías clave: Kafka, Spark, Flink, dbt, Airflow, warehouses, lakehouse, MLOps, Docker/Kubernetes |
 | 7 | [07_diagramas_mermaid.md](07_diagramas_mermaid.md) | **Diagramas Mermaid editables**: pipeline general, ETL, ELT, streaming, ML, DAG, secuencia y modelo ER |
+| 8 | [08_guia_resolver_caso.md](08_guia_resolver_caso.md) | **Guía paso a paso para resolver un caso**: requisitos → modelo → arquitectura → pipeline → ML → tecnologías, con plantilla de respuesta y ejemplo |
 | — | [plantillas/](plantillas/) | Esqueletos de código: pipeline en Python, config YAML, esquema SQL en estrella, validación |
 
 ## Flujo de trabajo recomendado
